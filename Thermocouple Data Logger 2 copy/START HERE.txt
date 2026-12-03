@@ -1,0 +1,10 @@
+Thermocouple Data Logger for Windows x64
+
+1. Extract the entire ZIP to a folder (do not run from the ZIP viewer).
+2. Plug in the Feather with a USB data cable. Close other serial monitors.
+3. Double-click Open 4 Loggers.cmd, Open 5 Loggers.cmd or Open 6 Loggers.cmd to match the installed firmware. Leave the console window open.
+4. Start recording, then Stop and save. CSV files go to your Windows Downloads folder. CSV Graph works without a board.
+
+Python, Qt and plotting libraries are included. No pip install is required.
+Only if changing kit or setting up a blank Feather: enter BOOTSEL and copy the matching StaticFireUSB.uf2 to RPI-RP2.
+For Windows PCs with Intel or AMD 64-bit processors.
